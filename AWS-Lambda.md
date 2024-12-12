@@ -7,6 +7,7 @@ Name your function
 Choose a runtime
 Click "Create function"
 2. Write the lambda code
+
 The example code below is the code used for this program to connect to the micro-controller and return proper responses
 
 ```python
@@ -74,3 +75,5 @@ def build_alexa_response(output):
             'shouldEndSession': True
         }
     }
+
+n
