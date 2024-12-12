@@ -1,3 +1,3 @@
 ## Home
 - [Home](Home)
-- [AWS Lambda](AWS/Lambda)
+- [AWS Lambda](AWS-Lambda)
