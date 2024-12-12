@@ -73,6 +73,8 @@ This guide covers the steps to set up a Flask application to run with Gunicorn a
    Group=www-data
    WorkingDirectory=/home/submarine
    ExecStart=/home/submarine/.local/bin/gunicorn -w 4 -b 0.0.0.0:5000 temp:app
+   StandardOutput=journal
+   StandardError=journal
 
    [Install]
    WantedBy=multi-user.target
