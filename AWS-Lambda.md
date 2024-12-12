@@ -9,7 +9,7 @@ Click "Create function"
 2. Write the lambda code
 The example code below is the code used for this program to connect to the micro-controller and return proper responses
 
-`
+"
 import json
 import requests
 
@@ -74,4 +74,4 @@ def build_alexa_response(output):
             'shouldEndSession': True
         }
     }
-'
+"
